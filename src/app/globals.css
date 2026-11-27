@@ -80,17 +80,6 @@
   padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
-.stitch-root > header,
-.stitch-root > footer,
-.stitch-root > nav,
-.stitch-root > aside {
-  display: none !important;
-}
-
-.stitch-root > main {
-  padding-top: 0 !important;
-}
-
 .rc-brand {
   display: inline-flex;
   align-items: center;
@@ -278,7 +267,7 @@ main section:nth-child(3) {
     scroll-behavior: auto !important;
   }
 
-  .stitch-spinner {
+  .rc-spinner {
     animation-duration: 1.2s !important;
     animation-iteration-count: infinite !important;
   }

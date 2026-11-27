@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
-import { StitchView } from "@/components/layout/StitchView";
-import { readDesign } from "@/lib/design";
+import { SolutionsView } from "@/components/solutions/SolutionsView";
+import { solutionsPage } from "@/data/solutions";
 
-export const metadata: Metadata = { title: "Solutions" };
+export const metadata: Metadata = {
+  title: "Solutions",
+  description: solutionsPage.body,
+};
 
 export default function SolutionsPage() {
-  return <StitchView html={readDesign("solutions")} />;
+  return <SolutionsView />;
 }

@@ -1,14 +1,8 @@
+import { catalog } from "./products";
+
 export type Service = {
   title: string;
   body: string;
-};
-
-export type Project = {
-  name: string;
-  industry: string;
-  status: string;
-  summary: string;
-  href: string;
 };
 
 export type ProcessStep = {
@@ -59,29 +53,13 @@ export const services = {
 
 export const projects = {
   intro: "Ideas turned into working solutions",
-  items: [
-    {
-      name: "AgroPulse",
-      industry: "Agriculture",
-      status: "Prototype",
-      summary: "Track production cycles, feed and mortality in one place instead of exercise books.",
-      href: "/products/agropulse",
-    },
-    {
-      name: "WealthTrack",
-      industry: "Finance",
-      status: "Beta",
-      summary: "See where your money goes and build financial discipline that lasts past the first week.",
-      href: "/products#wealthtrack",
-    },
-    {
-      name: "InsightPlus",
-      industry: "Education",
-      status: "Prototype",
-      summary: "Turn tutoring session data into clear student reports, reviewed by a person before they’re sent.",
-      href: "/products#insightplus",
-    },
-  ] satisfies Project[],
+  items: catalog.map((item) => ({
+    name: item.name,
+    industry: item.industry,
+    status: item.status,
+    summary: item.summary,
+    href: item.href,
+  })),
 };
 
 export const process = {

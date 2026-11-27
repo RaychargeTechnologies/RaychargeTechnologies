@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
-import { StitchView } from "@/components/layout/StitchView";
-import { readDesign } from "@/lib/design";
+import { AgroPulseView } from "@/components/products/AgroPulseView";
+import { agropulsePage } from "@/data/products";
 
-export const metadata: Metadata = { title: "AgroPulse" };
+export const metadata: Metadata = {
+  title: "AgroPulse",
+  description: agropulsePage.body,
+};
 
 export default function AgroPulsePage() {
-  return <StitchView html={readDesign("agropulse")} />;
+  return <AgroPulseView />;
 }

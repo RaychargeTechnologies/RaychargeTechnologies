@@ -14,7 +14,13 @@ export const site = {
   legalName: "RayCharge",
   logo: "/assets/images/raycharge-logo.png",
   logoAlt: "RayCharge Technologies",
-  email: "raychargetechnologies@gmail.com",
+  email: "engineering@raycharge.tech",
+  phone: "+234 (0) 816 600 1972",
+  phoneHref: "tel:+2348166001972",
+  whatsappHref:
+    "https://wa.me/2348166001972?text=Hello%20RayCharge%20Team%2C%20I%20would%20like%20to%20discuss%20a%20software%20system%20for%20our%20operations.",
+  address: "Central Business District, FCT Abuja, Nigeria",
+  hours: "Monday to Friday, 8:00 AM – 5:30 PM WAT",
   year: 2026,
 };
 
@@ -67,8 +73,8 @@ export const footer = {
   connect: [
     { label: "LinkedIn", href: "https://www.linkedin.com" },
     { label: "X / Twitter", href: "https://x.com" },
-    { label: "GitHub", href: "https://github.com" },
-    { label: "Email Us", href: "mailto:raychargetechnologies@gmail.com" },
+    { label: "WhatsApp", href: site.whatsappHref },
+    { label: "Email Us", href: `mailto:${site.email}` },
   ] satisfies NavLink[],
   legal: [
     { label: "Privacy", href: "/privacy" },
