@@ -14,7 +14,7 @@ export const site = {
   legalName: "RayCharge",
   logo: "/assets/images/raycharge-logo.png",
   logoAlt: "RayCharge Technologies",
-  email: "engineering@raycharge.tech",
+  email: "raychargetechnologies@gmail.com",
   phone: "+234 (0) 816 600 1972",
   phoneHref: "tel:+2348166001972",
   whatsappHref:
@@ -71,8 +71,8 @@ export const footer = {
     },
   ],
   connect: [
-    { label: "LinkedIn", href: "https://www.linkedin.com" },
-    { label: "X / Twitter", href: "https://x.com" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/company/raycharge-technologies" },
+    { label: "X / Twitter", href: "https://x.com/RayCharge_Tech" },
     { label: "WhatsApp", href: site.whatsappHref },
     { label: "Email Us", href: `mailto:${site.email}` },
   ] satisfies NavLink[],
